@@ -1,0 +1,14 @@
+name: CI workflow
+
+on:
+   push:
+      
+jobs:
+    build: #job name
+         runs-on: ubuntu-latest
+         steps:
+             - name: Checkout Code
+               uses: actions/checkout@v4 # clone the code on ubuntu server
+
+             - name: Setup Docker
+               uses: docker/setup-buildx-action@v4
